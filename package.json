@@ -1,0 +1,11 @@
+{
+  "name": "sitemap-to-llms-txt",
+  "version": "1.0.0",
+  "description": "Build llms.txt from a website's sitemap and page metadata, without dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "sitemap-to-llms-txt": "bin/sitemap-to-llms-txt.js" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "files": ["bin/", "src/", "README.md", "LICENSE"]
+}
